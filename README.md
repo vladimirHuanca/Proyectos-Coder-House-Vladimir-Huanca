@@ -1,7 +1,5 @@
 --##############----Preentrega Proyectos Coder House----##############--
-RetailPro — Consultas SQL sobre Ventas_Tech_DB (Módulos 3 a 5)
 
-Proyecto de la certificación Data Analyst. Construye en SQL Server la base Ventas_Tech_DB de TechStore (una cadena de tiendas de tecnología) y responde preguntas de negocio con consultas de agregación y JOINs.
 
 Autor: Vladimir Nicolas Huanca Grimaldes
 
