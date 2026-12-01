@@ -2,7 +2,7 @@
 
 
 Autor: Vladimir Nicolas Huanca Grimaldes
-
+```text
 Contenido del repositorio
 M3
 └──ventas_tech_db.sql
